@@ -1,83 +1,77 @@
-<h1 align="center">Hey 👋 I'm Abdulrahman — aka <span style="color:#fca311;">Mr. Alpha</span> ⚙️💻</h1>
-
-<div align="center">
-  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExMGd1a2tnejI3ejllMDF1djh4bHRpNTVnczRnOWw5anh4anU5emtteSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/O7x8QN7gMcsAxX8v2z/giphy.gif" width="250" />
-  
-</div>
+<p align="center">
+  <img src="./assets/banner.svg" alt="Abdulrahman A. Abdulrahman — DevSecOps Engineer" width="100%" />
+</p>
 
 <p align="center">
-  <b>DevOps Dreamer 💭 | Automation Addict 🤖 | Cloud Adventurer ☁️</b>
+  <strong>DevSecOps Engineer</strong> · 3+ years building automated cloud platforms, Zero-Trust infrastructure, and security-first CI/CD pipelines across <strong>AWS</strong> and <strong>Azure</strong>.
+</p>
+
+<p align="center">
+  <a href="https://abdulrahman-a-abdulrahman.web.app/"><img src="https://img.shields.io/badge/Portfolio-00e5a0?style=for-the-badge&logo=googlechrome&logoColor=04130d" alt="Portfolio" /></a>
+  <a href="https://hisnar.web.app/"><img src="https://img.shields.io/badge/Hisnar_Blog-22d3ee?style=for-the-badge&logo=astro&logoColor=04130d" alt="Hisnar Blog" /></a>
+  <a href="https://abdulrahman-a-abdulrahman.web.app/Abdulrahman_Abdulrahman_Resume.pdf"><img src="https://img.shields.io/badge/Resume_PDF-0f172a?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume PDF" /></a>
+  <a href="https://www.linkedin.com/in/abdulrahman-a-abdulrahman/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:abdulrahman.a.abdulrahman@hotmail.com"><img src="https://img.shields.io/badge/Email-334155?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email" /></a>
 </p>
 
 ---
 
-### 🔥 Who Am I?
+### Impact at a Glance
 
-🎓 CS Graduate  
-🧑‍💻 Former IT Support Specialist  
-🛠 DevOps Engineer in Progress  
-📣 Tech Educator at <a href="https://abdulrahmanalpha.hashnode.dev/">MrAlphaHub</a>
-
-I love turning complex cloud problems into clean, automated solutions…  
-And making DevOps **fun**, **practical**, and **understandable** 🧩
+| `99.9% SLA · 50K+ Users` | `50+ Workloads → AWS` | `68+ Hands-On Tutorials` |
+| :--- | :--- | :--- |
+| Built and operated a Zero-Trust hybrid online exam platform with Windows Server, Active Directory, Elastic dashboards (`200+` metrics), and Python automation. | Migrated enterprise workloads to AWS across `20+` repositories using Terraform, Ansible, HashiCorp Vault, GitOps, and GitHub Actions. | Author of [**Hisnar**](https://hisnar.web.app/), a bilingual (English & Arabic) DevSecOps engineering blog with runnable configs and verified runs. |
 
 ---
 
-### 🚀 Tech Stack I Love
+### Security-First Delivery Pipeline
 
-```yaml
-Languages:        [ Bash, Python, JavaScript, C++ ]
-Infrastructure:   [ Terraform, Ansible, AWS CloudFormation ]
-CI/CD:            [ Jenkins, GitHub Actions, CircleCI ]
-Cloud:            [ AWS ☁️, GCP 🚀, Azure ⚡ ]
-Containers:       [ Docker 🐳, Kubernetes ☸️ ]
-Monitoring:       [ Prometheus 📊, Grafana 📈 ]
-Version Control:  [ Git 🔁 ]
-````
+Every release pipeline I design shifts security gates left so flaws are caught before they reach production:
 
----
-
-### 🧠 Projects I’m Proud Of
-
-* 🧱 **[K8s Cluster on AWS with Terraform](https://github.com/AbdulrahmanAlpha/Provision-a-Kubernetes-cluster-on-AWS-using-Terraform)**
-* 🌀 **[Serverless App on AWS Lambda + Terraform](https://github.com/AbdulrahmanAlpha/Deploying-a-Serverless-Application-on-AWS-Lambda-using-Terraform)**
-* 🔄 **[CI/CD Pipeline on GCP with Terraform + Jenkins](https://github.com/AbdulrahmanAlpha/Build-a-CI-CD-pipeline-on-Google-Cloud-Platform-using-Terraform-and-Jenkins)**
+| Stage | Control | Tooling |
+| :--- | :--- | :--- |
+| **01 · Secrets** | Pre-commit & repo secret scanning | `Gitleaks` · `HashiCorp Vault` · `OpenBao` |
+| **02 · SAST** | Static code & C#/.NET security gates | `SonarQube` · `Semgrep` · `Security Code Scan` |
+| **03 · SCA & SBOM** | Dependency & container vulnerability checks | `Trivy` · `Grype` · `Syft` |
+| **04 · Build** | Minimal, non-root, signed artifacts | `Docker` · `Helm` |
+| **05 · DAST** | Automated live-app & API probing | `OWASP ZAP` · `Nuclei` · `Katana` · `Wapiti` · `Nikto` |
+| **06 · Deploy** | Declarative IaC & GitOps delivery | `Terraform` · `Kubernetes (EKS)` · `Argo CD` |
+| **07 · Monitor** | Metrics, alerts & runtime detection | `Prometheus` · `Grafana` · `Elastic Stack` · `Falco` |
 
 ---
 
-### 📚 Featured Blogs
+### Core Stack
 
-* 🔐 [Securing the Software Delivery Pipeline](https://abdulrahmanalpha.hashnode.dev/securing-the-software-delivery-pipeline-a-step-by-step-guide)
-* 🛠 [Infrastructure Automation with Terraform](https://abdulrahmanalpha.hashnode.dev/infrastructure-automation-with-terraform)
-* 🚀 [CI/CD Pipeline: Automating Software Delivery](https://abdulrahmanalpha.hashnode.dev/cicd-pipeline-automating-software-delivery)
-
-More on 👉 [MrAlphaHub Blog](https://abdulrahmanalpha.hashnode.dev/)
-
----
-
-### 📬 Contact Me
-
-* 📧 **Email:** [abdulrahman.a.muhammad00@gmail.com](mailto:abdulrahman.a.muhammad00@gmail.com)
-* 📱 **Phone:** +20 109 931 9413
-* 🌍 **Location:** Egypt
-* 🖥️ **Portfolio:** [abdulrahman-a-muhammad.web.app](https://abdulrahman-alpha.web.app)
+| Domain | Technologies |
+| :--- | :--- |
+| **Cloud & IaC** | `AWS` · `Azure` · `GCP` · `Terraform` · `Ansible` · `Checkov` |
+| **Containers & K8s** | `Docker` · `Kubernetes (EKS)` · `Helm` · `Kyverno` · `Cosign` |
+| **CI/CD & GitOps** | `GitLab CI/CD` · `GitHub Actions` · `Azure DevOps` · `Jenkins` · `Argo CD` |
+| **DevSecOps & AppSec** | `Gitleaks` · `SonarQube` · `Semgrep` · `Trivy` · `Grype` · `OWASP ZAP` · `Vault` |
+| **OS, Observability & Code** | `Linux` · `Windows Server` · `Active Directory` · `Prometheus` · `Grafana` · `Elastic` · `Python` · `Bash` |
 
 ---
 
-### 📄 Resume
+### Featured Projects & Platforms
 
-Need the full story?
-
-[![Resume](https://img.shields.io/badge/View_My_Resume-0078D4?style=for-the-badge\&logo=microsoftword\&logoColor=white)](https://abdulrahman-a-muhammad.web.app/assets/resume.pdf)
-
----
-
-### 🤝 Let’s Connect!
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/Abdulrahman-A-Muhammad)
-[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge\&logo=twitter\&logoColor=white)](https://twitter.com/AbdurahmanAlpha)
-[![Blog](https://img.shields.io/badge/Hashnode-Blog-blueviolet?style=for-the-badge\&logo=hashnode\&logoColor=white)](https://abdulrahmanalpha.hashnode.dev)
+| Project | What It Does | Links |
+| :--- | :--- | :--- |
+| **Hisnar** | Bilingual (EN/AR) DevSecOps blog with verified terminal outputs, architecture diagrams, and reusable security configs. | [Live Site](https://hisnar.web.app/) · [Arabic Edition](https://hisnar.web.app/ar/) |
+| **k8s-3tier-devops** | End-to-end 3-tier web application on AWS EKS provisioned with Terraform, Docker, and Jenkins CI/CD. | [Repository](https://github.com/abdulrahman-a-abdulrahman/k8s-3tier-devops) |
+| **terraform-multicloud** | Modular Terraform IaC across AWS, Azure, and GCP with isolated `dev`, `staging`, and `prod` environments. | [Repository](https://github.com/Abdulrahman-A-Muhammad/terraform-multicloud) |
 
 ---
 
-> “Learn as if you will live forever, live like you will die tomorrow.” – Gandhi 🧘
+### Featured Series on Hisnar
+
+- **[Hardened Pipelines](https://hisnar.web.app/series/hardened-pipelines/)** — Stop leaking secrets, catch vulnerable PRs, generate SBOMs, block misconfigured Terraform, and run DAST in CI.
+- **[Hardened Kubernetes](https://hisnar.web.app/series/hardened-kubernetes/)** — Lock down pods, enforce NetworkPolicies, admit-gate manifests with Kyverno, sign images with Cosign, and detect breakouts with Falco.
+- **[AWS for DevOps Beginners](https://hisnar.web.app/series/aws-for-devops-beginners/)** — IAM least privilege, VPC networking, load balancers, and secure connectivity.
+- **[Linux for DevOps Beginners](https://hisnar.web.app/series/linux-for-devops-beginners/)** — Permissions, networking triage, package management, and restore-tested backups.
+
+---
+
+<p align="center">
+  <strong>Cairo, Egypt</strong> · Worldwide Remote · Arabic &amp; English<br />
+  <a href="mailto:abdulrahman.a.abdulrahman@hotmail.com">abdulrahman.a.abdulrahman@hotmail.com</a> · <a href="https://wa.me/201099319413">WhatsApp</a> · <a href="https://www.linkedin.com/in/abdulrahman-a-abdulrahman/">LinkedIn</a>
+</p>
