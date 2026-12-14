@@ -7,20 +7,33 @@
 </p>
 
 <p align="center">
-  <a href="https://abdulrahman-a-abdulrahman.web.app/"><img src="https://img.shields.io/badge/Portfolio-00e5a0?style=for-the-badge&logo=googlechrome&logoColor=04130d" alt="Portfolio" /></a>
-  <a href="https://hisnar.web.app/"><img src="https://img.shields.io/badge/Hisnar_Blog-22d3ee?style=for-the-badge&logo=astro&logoColor=04130d" alt="Hisnar Blog" /></a>
-  <a href="https://abdulrahman-a-abdulrahman.web.app/Abdulrahman_Abdulrahman_Resume.pdf"><img src="https://img.shields.io/badge/Resume_PDF-0f172a?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume PDF" /></a>
-  <a href="https://www.linkedin.com/in/abdulrahman-a-abdulrahman/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:abdulrahman.a.abdulrahman@hotmail.com"><img src="https://img.shields.io/badge/Email-334155?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email" /></a>
+  <a href="https://abdulrahman-a-abdulrahman.web.app/"><img src="https://img.shields.io/badge/Portfolio-Live-059669?style=for-the-badge&labelColor=0f172a" alt="Portfolio" /></a>
+  <a href="https://hisnar.web.app/"><img src="https://img.shields.io/badge/Blog-Hisnar-0891b2?style=for-the-badge&labelColor=0f172a" alt="Hisnar Blog" /></a>
+  <a href="https://abdulrahman-a-abdulrahman.web.app/Abdulrahman_Abdulrahman_Resume.pdf"><img src="https://img.shields.io/badge/Resume-PDF-334155?style=for-the-badge&labelColor=0f172a" alt="Resume PDF" /></a>
+  <a href="https://www.linkedin.com/in/abdulrahman-a-abdulrahman/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&labelColor=0f172a" alt="LinkedIn" /></a>
+  <a href="mailto:abdulrahman.a.abdulrahman@hotmail.com"><img src="https://img.shields.io/badge/Email-Contact-1e293b?style=for-the-badge&labelColor=0f172a" alt="Email" /></a>
 </p>
 
 ---
 
 ### Impact at a Glance
 
-| `99.9% SLA · 50K+ Users` | `50+ Workloads → AWS` | `68+ Hands-On Tutorials` |
-| :--- | :--- | :--- |
-| Built and operated a Zero-Trust hybrid online exam platform with Windows Server, Active Directory, Elastic dashboards (`200+` metrics), and Python automation. | Migrated enterprise workloads to AWS across `20+` repositories using Terraform, Ansible, HashiCorp Vault, GitOps, and GitHub Actions. | Author of [**Hisnar**](https://hisnar.web.app/), a bilingual (English & Arabic) DevSecOps engineering blog with runnable configs and verified runs. |
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <strong>99.9% SLA · 50K+ Users</strong><br /><br />
+      Built and operated a Zero-Trust hybrid online exam platform with Windows Server, Active Directory, Elastic dashboards (<code>200+</code> metrics), and Python automation.
+    </td>
+    <td width="33%" valign="top">
+      <strong>50+ Workloads → AWS</strong><br /><br />
+      Migrated enterprise workloads to AWS across <code>20+</code> repositories using Terraform, Ansible, HashiCorp Vault, GitOps, and GitHub Actions.
+    </td>
+    <td width="33%" valign="top">
+      <strong>68+ Hands-On Tutorials</strong><br /><br />
+      Author of <a href="https://hisnar.web.app/"><strong>Hisnar</strong></a>, a bilingual (English &amp; Arabic) DevSecOps engineering blog with runnable configs and verified runs.
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -40,6 +53,20 @@ Every release pipeline I design shifts security gates left so flaws are caught b
 
 ---
 
+### Featured Projects & Platforms
+
+- **[Hisnar Blog](https://hisnar.web.app/)** ([Arabic Edition](https://hisnar.web.app/ar/)) — Bilingual DevSecOps engineering blog with verified terminal outputs, architecture diagrams, and reusable security configs.
+- **[k8s-3tier-devops](https://github.com/abdulrahman-a-abdulrahman/k8s-3tier-devops)** — End-to-end 3-tier web application on AWS EKS provisioned with Terraform, Docker, and Jenkins CI/CD.
+- **[terraform-multicloud](https://github.com/Abdulrahman-A-Muhammad/terraform-multicloud)** — Modular Terraform IaC across AWS, Azure, and GCP with isolated `dev`, `staging`, and `prod` environments.
+
+#### Featured DevSecOps Series
+- **[Hardened Pipelines](https://hisnar.web.app/series/hardened-pipelines/)** — Stop leaking secrets, catch vulnerable PRs, generate SBOMs, block misconfigured Terraform, and run DAST in CI.
+- **[Hardened Kubernetes](https://hisnar.web.app/series/hardened-kubernetes/)** — Lock down pods, enforce NetworkPolicies, admit-gate manifests with Kyverno, sign images with Cosign, and detect breakouts with Falco.
+- **[AWS for DevOps Beginners](https://hisnar.web.app/series/aws-for-devops-beginners/)** — IAM least privilege, VPC networking, load balancers, and secure connectivity.
+- **[Linux for DevOps Beginners](https://hisnar.web.app/series/linux-for-devops-beginners/)** — Permissions, networking triage, package management, and restore-tested backups.
+
+---
+
 ### Core Stack
 
 | Domain | Technologies |
@@ -49,25 +76,6 @@ Every release pipeline I design shifts security gates left so flaws are caught b
 | **CI/CD & GitOps** | `GitLab CI/CD` · `GitHub Actions` · `Azure DevOps` · `Jenkins` · `Argo CD` |
 | **DevSecOps & AppSec** | `Gitleaks` · `SonarQube` · `Semgrep` · `Trivy` · `Grype` · `OWASP ZAP` · `Vault` |
 | **OS, Observability & Code** | `Linux` · `Windows Server` · `Active Directory` · `Prometheus` · `Grafana` · `Elastic` · `Python` · `Bash` |
-
----
-
-### Featured Projects & Platforms
-
-| Project | What It Does | Links |
-| :--- | :--- | :--- |
-| **Hisnar** | Bilingual (EN/AR) DevSecOps blog with verified terminal outputs, architecture diagrams, and reusable security configs. | [Live Site](https://hisnar.web.app/) · [Arabic Edition](https://hisnar.web.app/ar/) |
-| **k8s-3tier-devops** | End-to-end 3-tier web application on AWS EKS provisioned with Terraform, Docker, and Jenkins CI/CD. | [Repository](https://github.com/abdulrahman-a-abdulrahman/k8s-3tier-devops) |
-| **terraform-multicloud** | Modular Terraform IaC across AWS, Azure, and GCP with isolated `dev`, `staging`, and `prod` environments. | [Repository](https://github.com/Abdulrahman-A-Muhammad/terraform-multicloud) |
-
----
-
-### Featured Series on Hisnar
-
-- **[Hardened Pipelines](https://hisnar.web.app/series/hardened-pipelines/)** — Stop leaking secrets, catch vulnerable PRs, generate SBOMs, block misconfigured Terraform, and run DAST in CI.
-- **[Hardened Kubernetes](https://hisnar.web.app/series/hardened-kubernetes/)** — Lock down pods, enforce NetworkPolicies, admit-gate manifests with Kyverno, sign images with Cosign, and detect breakouts with Falco.
-- **[AWS for DevOps Beginners](https://hisnar.web.app/series/aws-for-devops-beginners/)** — IAM least privilege, VPC networking, load balancers, and secure connectivity.
-- **[Linux for DevOps Beginners](https://hisnar.web.app/series/linux-for-devops-beginners/)** — Permissions, networking triage, package management, and restore-tested backups.
 
 ---
 

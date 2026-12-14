@@ -1,24 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="Abdulrahman A. Abdulrahman — DevSecOps Engineer">
   <defs>
-    <linearGradient id="g" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="64" y2="64">
-      <stop offset="0" stop-color="#00e5a0"/>
-      <stop offset="1" stop-color="#38bdf8"/>
-    </linearGradient>
     <linearGradient id="gh" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#00e5a0"/>
       <stop offset="1" stop-color="#38bdf8"/>
     </linearGradient>
-    <clipPath id="aa-clip">
-      <rect x="0" y="11" width="64" height="39"/>
-    </clipPath>
     <clipPath id="card-clip">
       <rect width="1200" height="280" rx="18"/>
     </clipPath>
-    <radialGradient id="glow1" cx="0.90" cy="0.12" r="0.58">
-      <stop offset="0" stop-color="#00e5a0" stop-opacity="0.20"/>
+    <radialGradient id="glow1" cx="0.88" cy="0.14" r="0.58">
+      <stop offset="0" stop-color="#00e5a0" stop-opacity="0.18"/>
       <stop offset="1" stop-color="#00e5a0" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="glow2" cx="0.08" cy="0.92" r="0.55">
+    <radialGradient id="glow2" cx="0.10" cy="0.90" r="0.55">
       <stop offset="0" stop-color="#38bdf8" stop-opacity="0.14"/>
       <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
     </radialGradient>
@@ -31,7 +24,7 @@
     <rect width="1200" height="280" fill="url(#glow2)"/>
 
     <!-- Subtle Architectural Grid -->
-    <g stroke="#ffffff" stroke-opacity="0.035" stroke-width="1">
+    <g stroke="#ffffff" stroke-opacity="0.032" stroke-width="1">
       <line x1="80" y1="0" x2="80" y2="280"/><line x1="160" y1="0" x2="160" y2="280"/>
       <line x1="240" y1="0" x2="240" y2="280"/><line x1="320" y1="0" x2="320" y2="280"/>
       <line x1="400" y1="0" x2="400" y2="280"/><line x1="480" y1="0" x2="480" y2="280"/>
@@ -46,45 +39,44 @@
     <!-- Top Accent Rule -->
     <rect x="0" y="0" width="1200" height="4" fill="url(#gh)"/>
 
-    <!-- AA Monogram Mark (Top-Right) -->
-    <g transform="translate(1072 44) scale(1.25)">
-      <rect width="64" height="64" rx="15" fill="url(#g)"/>
-      <g transform="translate(0 1)" clip-path="url(#aa-clip)" fill="none" stroke="#04130d" stroke-linejoin="miter" stroke-miterlimit="10">
-        <path d="M6.74 54L20 12L32 50L44 12L57.26 54" stroke-width="5.4"/>
-        <path d="M12.4 36H27.6M36.4 36H51.6" stroke-width="4.6"/>
-      </g>
+    <!-- Top-Right Availability Pill -->
+    <g transform="translate(918 46)">
+      <rect width="226" height="32" rx="16" fill="#0e151d" stroke="#1e293b" stroke-width="1.2"/>
+      <circle cx="20" cy="16" r="7" fill="#00e5a0" fill-opacity="0.18"/>
+      <circle cx="20" cy="16" r="4" fill="#00e5a0"/>
+      <text x="36" y="20" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" font-weight="600" fill="#cbd5e1" letter-spacing="1.2">CAIRO, EG · REMOTE</text>
     </g>
 
     <!-- Eyebrow, Title & Subtitle -->
-    <text x="56" y="64" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" font-weight="700" fill="#00e5a0" letter-spacing="2.4">DEVSECOPS · CLOUD INFRASTRUCTURE · PLATFORM AUTOMATION</text>
-    <text x="56" y="122" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="48" font-weight="800" fill="#f8fafc" letter-spacing="-1">Abdulrahman A. Abdulrahman</text>
-    <text x="56" y="162" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="21" font-weight="500" fill="#94a3b8">Fast releases. Safe releases. Security built into every commit.</text>
+    <text x="56" y="66" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" font-weight="700" fill="#00e5a0" letter-spacing="2.4">DEVSECOPS · CLOUD INFRASTRUCTURE · PLATFORM AUTOMATION</text>
+    <text x="56" y="124" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="48" font-weight="800" fill="#f8fafc" letter-spacing="-1">Abdulrahman A. Abdulrahman</text>
+    <text x="56" y="164" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="21" font-weight="500" fill="#94a3b8">Fast releases. Safe releases. Security built into every commit.</text>
 
-    <!-- 7-Stage Pipeline Bar -->
-    <g transform="translate(56 218)">
-      <rect x="0" y="-1" width="1088" height="2" fill="#1e293b"/>
-      <rect x="0" y="-1" width="907" height="2" fill="url(#gh)"/>
+    <!-- 7-Stage Hardened Pipeline Bar -->
+    <g transform="translate(56 220)">
+      <rect x="0" y="-1.5" width="1088" height="3" rx="1.5" fill="url(#gh)" fill-opacity="0.25"/>
+      <rect x="0" y="-1.5" width="1088" height="3" rx="1.5" fill="url(#gh)"/>
 
-      <circle cx="0" cy="0" r="6" fill="#070b10" stroke="url(#gh)" stroke-width="2.5"/>
-      <text x="0" y="24" font-family="ui-monospace,Consolas,monospace" font-size="12" font-weight="600" fill="#cbd5e1">01 Secrets</text>
+      <circle cx="0" cy="0" r="6.5" fill="#070b10" stroke="#00e5a0" stroke-width="2.5"/>
+      <text x="0" y="25" font-family="ui-monospace,Consolas,monospace" font-size="12" font-weight="600" fill="#cbd5e1">01 Secrets</text>
 
-      <circle cx="181" cy="0" r="6" fill="#070b10" stroke="url(#gh)" stroke-width="2.5"/>
-      <text x="181" y="24" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="12" font-weight="600" fill="#cbd5e1">02 SAST</text>
+      <circle cx="181" cy="0" r="6.5" fill="#070b10" stroke="#0ae0ae" stroke-width="2.5"/>
+      <text x="181" y="25" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="12" font-weight="600" fill="#cbd5e1">02 SAST</text>
 
-      <circle cx="362" cy="0" r="6" fill="#070b10" stroke="url(#gh)" stroke-width="2.5"/>
-      <text x="362" y="24" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="12" font-weight="600" fill="#cbd5e1">03 SCA</text>
+      <circle cx="362" cy="0" r="6.5" fill="#070b10" stroke="#15d8bc" stroke-width="2.5"/>
+      <text x="362" y="25" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="12" font-weight="600" fill="#cbd5e1">03 SCA</text>
 
-      <circle cx="544" cy="0" r="6" fill="#070b10" stroke="url(#gh)" stroke-width="2.5"/>
-      <text x="544" y="24" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="12" font-weight="600" fill="#cbd5e1">04 Build</text>
+      <circle cx="544" cy="0" r="6.5" fill="#070b10" stroke="#1fd1cc" stroke-width="2.5"/>
+      <text x="544" y="25" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="12" font-weight="600" fill="#cbd5e1">04 Build</text>
 
-      <circle cx="725" cy="0" r="6" fill="#070b10" stroke="url(#gh)" stroke-width="2.5"/>
-      <text x="725" y="24" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="12" font-weight="600" fill="#cbd5e1">05 DAST</text>
+      <circle cx="725" cy="0" r="6.5" fill="#070b10" stroke="#28c9dc" stroke-width="2.5"/>
+      <text x="725" y="25" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="12" font-weight="600" fill="#cbd5e1">05 DAST</text>
 
-      <circle cx="907" cy="0" r="7.5" fill="url(#gh)"/>
-      <text x="907" y="24" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="12" font-weight="700" fill="#00e5a0">06 Deploy</text>
+      <circle cx="907" cy="0" r="6.5" fill="#070b10" stroke="#31c2eb" stroke-width="2.5"/>
+      <text x="907" y="25" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="12" font-weight="600" fill="#cbd5e1">06 Deploy</text>
 
-      <circle cx="1088" cy="0" r="6" fill="#070b10" stroke="#334155" stroke-width="2.5"/>
-      <text x="1088" y="24" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="12" font-weight="600" fill="#94a3b8">07 Monitor</text>
+      <circle cx="1088" cy="0" r="6.5" fill="#070b10" stroke="#38bdf8" stroke-width="2.5"/>
+      <text x="1088" y="25" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="12" font-weight="600" fill="#cbd5e1">07 Monitor</text>
     </g>
   </g>
 
